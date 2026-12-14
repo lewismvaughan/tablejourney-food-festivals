@@ -7,10 +7,10 @@ size_categories: [1K<n<10K]
 
 # TableJourney food festival calendar
 
-1,753 food festivals in 63 countries and 314 cities, each with the dates of its
+1,802 food festivals in 65 countries and 325 cities, each with the dates of its
 next edition, from the guides at [TableJourney](https://tablejourney.com). Rebuilt from the same data as the site's
 [festival calendar](https://tablejourney.com/festivals/) and [statistics](https://tablejourney.com/festivals/statistics/).
-Snapshot: 2026-12-07. Permanent record: [doi.org/10.5281/zenodo.23142697](https://doi.org/10.5281/zenodo.23142697) (Zenodo).
+Snapshot: 2026-12-14. Permanent record: [doi.org/10.5281/zenodo.23142697](https://doi.org/10.5281/zenodo.23142697) (Zenodo).
 
 ## Files
 
