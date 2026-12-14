@@ -1134,20 +1134,6 @@
   "page_url": "https://tablejourney.com/slovakia/bratislava/festivals/bratislava-christmas-market/"
  },
  {
-  "name": "Bath Christmas Market",
-  "city": "Bath",
-  "country": "United Kingdom",
-  "start_date": "2026-11-26",
-  "end_date": "2026-12-13",
-  "month": "November",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "Christmas markets; Wine festivals; Street food festivals",
-  "focus": "Artisan food and drink, mulled wine and street food among craft chalets",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/united-kingdom/bath/festivals/bath-christmas-market/"
- },
- {
   "name": "Marche de Noel du Capitole",
   "city": "Toulouse",
   "country": "France",
@@ -1414,20 +1400,6 @@
   "page_url": "https://tablejourney.com/czech-republic/prague/festivals/wenceslas-square-christmas-market/"
  },
  {
-  "name": "Mercado de Natal do Campo Pequeno",
-  "city": "Lisbon",
-  "country": "Portugal",
-  "start_date": "2026-11-28",
-  "end_date": "2026-12-08",
-  "month": "November",
-  "dates_confirmed": false,
-  "recurs": "yearly",
-  "kinds": "Christmas markets; Wine festivals; Food and wine festivals",
-  "focus": "Gourmet food, wine, design and crafts",
-  "free_entry": "",
-  "page_url": "https://tablejourney.com/portugal/lisbon/festivals/mercado-de-natal-campo-pequeno/"
- },
- {
   "name": "Village de Noël",
   "city": "Cannes",
   "country": "France",
@@ -1582,34 +1554,6 @@
   "page_url": "https://tablejourney.com/belgium/antwerp/festivals/antwerp-christmas-market-festival/"
  },
  {
-  "name": "Oh Bej Oh Bej",
-  "city": "Milan",
-  "country": "Italy",
-  "start_date": "2026-12-04",
-  "end_date": "2026-12-07",
-  "month": "December",
-  "dates_confirmed": false,
-  "recurs": "yearly",
-  "kinds": "Harvest festivals",
-  "focus": "Traditional sweets, panettone, roasted chestnuts and firunatt (smoked chestnuts)",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/italy/milan/festivals/oh-bej-oh-bej/"
- },
- {
-  "name": "Salon Saveurs des Plaisirs Gourmands",
-  "city": "Paris",
-  "country": "France",
-  "start_date": "2026-12-04",
-  "end_date": "2026-12-07",
-  "month": "December",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "",
-  "focus": "Regional products, fine grocery and French wines",
-  "free_entry": false,
-  "page_url": "https://tablejourney.com/france/paris/festivals/salon-saveurs-des-plaisirs-gourmands/"
- },
- {
   "name": "Winterlit Holiday Market",
   "city": "Santa Monica",
   "country": "United States",
@@ -1622,20 +1566,6 @@
   "focus": "Holiday market amid downtown dining",
   "free_entry": true,
   "page_url": "https://tablejourney.com/united-states/santa-monica/festivals/winterlit-holiday-market/"
- },
- {
-  "name": "Norsk Folkemuseum Christmas Fair",
-  "city": "Oslo",
-  "country": "Norway",
-  "start_date": "2026-12-05",
-  "end_date": "2026-12-13",
-  "month": "December",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "Christmas markets",
-  "focus": "Traditional Norwegian Christmas food, lefse, Christmas porridge, old-fashioned sweets, Christmas ale wort",
-  "free_entry": false,
-  "page_url": "https://tablejourney.com/norway/oslo/festivals/norsk-folkemuseum-christmas-fair-oslo/"
  },
  {
   "name": "Christmas Night Market in Chiba Park",
@@ -1666,230 +1596,6 @@
   "page_url": "https://tablejourney.com/united-states/denver/festivals/denver-winter-market/"
  },
  {
-  "name": "Audubon Park Community Market Monday",
-  "city": "Orlando",
-  "country": "United States",
-  "start_date": "2026-12-07",
-  "end_date": "2026-12-07",
-  "month": "December",
-  "dates_confirmed": false,
-  "recurs": "yearly",
-  "kinds": "Street food festivals; Coffee and tea festivals",
-  "focus": "Food trucks, prepared food, live music",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/united-states/orlando/festivals/audubon-park-market-festival/"
- },
- {
-  "name": "Vaquería de la Ciudad",
-  "city": "Mérida",
-  "country": "Mexico",
-  "start_date": "2026-12-07",
-  "end_date": "2026-12-07",
-  "month": "December",
-  "dates_confirmed": false,
-  "recurs": "yearly",
-  "kinds": "",
-  "focus": "Yucatán dance + marquesita carts",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/mexico/merida/festivals/vaqueria-yucatan-plaza-grande/"
- },
- {
-  "name": "Fierucola dell'Immacolata",
-  "city": "Florence",
-  "country": "Italy",
-  "start_date": "2026-12-08",
-  "end_date": "2026-12-08",
-  "month": "December",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "",
-  "focus": "Tuscan organic smallholder produce",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/italy/florence/festivals/fierucola-dell-immacolata/"
- },
- {
-  "name": "Street Food Thursday at Markthalle Neun",
-  "city": "Berlin",
-  "country": "Germany",
-  "start_date": "2026-12-10",
-  "end_date": "2026-12-10",
-  "month": "December",
-  "dates_confirmed": false,
-  "recurs": "yearly",
-  "kinds": "Street food festivals",
-  "focus": "Street food from chefs and cooks without their own restaurant",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/germany/berlin/festivals/street-food-thursday-series/"
- },
- {
-  "name": "Kilkenny Farmers Market",
-  "city": "Kilkenny",
-  "country": "Ireland",
-  "start_date": "2026-12-10",
-  "end_date": "2026-12-10",
-  "month": "December",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "Cheese festivals",
-  "focus": "",
-  "free_entry": "",
-  "page_url": "https://tablejourney.com/ireland/kilkenny/festivals/kilkenny-farmers-market-weekly/"
- },
- {
-  "name": "Mahon Point Farmers' Market",
-  "city": "Cork",
-  "country": "Ireland",
-  "start_date": "2026-12-10",
-  "end_date": "2026-12-10",
-  "month": "December",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "Street food festivals",
-  "focus": "Local producers, organic food and street food stalls",
-  "free_entry": "",
-  "page_url": "https://tablejourney.com/ireland/cork/festivals/mahon-point-summer-market/"
- },
- {
-  "name": "Veggie Thursday (Donderdag Veggiedag)",
-  "city": "Ghent",
-  "country": "Belgium",
-  "start_date": "2026-12-10",
-  "end_date": "2026-12-10",
-  "month": "December",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "Vegan and vegetarian festivals",
-  "focus": "",
-  "free_entry": "",
-  "page_url": "https://tablejourney.com/belgium/ghent/festivals/veggie-thursday-ghent/"
- },
- {
-  "name": "National Street Food Festival",
-  "city": "Delhi",
-  "country": "India",
-  "start_date": "2026-12-11",
-  "end_date": "2026-12-13",
-  "month": "December",
-  "dates_confirmed": false,
-  "recurs": "yearly",
-  "kinds": "Street food festivals",
-  "focus": "Regional Indian street food from vendors in 27 states and union territories",
-  "free_entry": "",
-  "page_url": "https://tablejourney.com/india/delhi/festivals/national-street-food-festival/"
- },
- {
-  "name": "A Taste of Christmas at Adelaide Central Market",
-  "city": "Adelaide",
-  "country": "Australia",
-  "start_date": "2026-12-11",
-  "end_date": "2026-12-11",
-  "month": "December",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "Wine festivals",
-  "focus": "Seasonal tastings from Market traders and a pop-up wine bar",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/australia/adelaide/festivals/a-taste-of-christmas-central-market/"
- },
- {
-  "name": "Fête de l'Escalade",
-  "city": "Geneva",
-  "country": "Switzerland",
-  "start_date": "2026-12-11",
-  "end_date": "2026-12-13",
-  "month": "December",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "Chocolate and dessert festivals",
-  "focus": "Chocolate cauldron with marzipan vegetables",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/switzerland/geneva/festivals/fete-de-l-escalade/"
- },
- {
-  "name": "Forsyth Farmers' Market (Weekly)",
-  "city": "Savannah",
-  "country": "United States",
-  "start_date": "2026-12-12",
-  "end_date": "2026-12-12",
-  "month": "December",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "Cheese festivals",
-  "focus": "Produce, pastured meats, local honey, dairy, bread and prepared foods",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/united-states/savannah/festivals/forsyth-farmers-market-festival/"
- },
- {
-  "name": "Bordeaux Tasting Grand Cru Classes",
-  "city": "Bordeaux",
-  "country": "France",
-  "start_date": "2026-12-12",
-  "end_date": "2026-12-13",
-  "month": "December",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "",
-  "focus": "Bordeaux Grand Cru and classed-growth tastings, masterclasses with chateaux winemakers",
-  "free_entry": false,
-  "page_url": "https://tablejourney.com/france/bordeaux/festivals/bordeaux-tasting-grand-cru-classes/"
- },
- {
-  "name": "Soupsköl at Wintersköl",
-  "city": "Aspen",
-  "country": "United States",
-  "start_date": "2026-12-12",
-  "end_date": "2026-12-12",
-  "month": "December",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "",
-  "focus": "Soups from Roaring Fork Valley restaurants, judged by the public",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/united-states/aspen/festivals/soupskol/"
- },
- {
-  "name": "Mississippi Farmers Market Summer Season",
-  "city": "Jackson",
-  "country": "United States",
-  "start_date": "2026-12-12",
-  "end_date": "2026-12-12",
-  "month": "December",
-  "dates_confirmed": false,
-  "recurs": "yearly",
-  "kinds": "",
-  "focus": "Mississippi-grown produce and artisan food",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/united-states/jackson/festivals/mississippi-farmers-market-seasonal/"
- },
- {
-  "name": "Ybor City Saturday Market",
-  "city": "Tampa",
-  "country": "United States",
-  "start_date": "2026-12-12",
-  "end_date": "2026-12-12",
-  "month": "December",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "",
-  "focus": "Local produce, baked goods and gourmet foods",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/united-states/tampa/festivals/ybor-saturday-market-festival/"
- },
- {
-  "name": "Wintersköl Beer Festival",
-  "city": "Aspen",
-  "country": "United States",
-  "start_date": "2026-12-12",
-  "end_date": "2026-12-12",
-  "month": "December",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "Beer festivals; Wine festivals",
-  "focus": "Regional beer, wine and spirits",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/united-states/aspen/festivals/winterskol-beer-festival/"
- },
- {
   "name": "Kerstmarkt Rotterdamse Oogst",
   "city": "Rotterdam",
   "country": "Netherlands",
@@ -1918,74 +1624,32 @@
   "page_url": "https://tablejourney.com/spain/salou/festivals/fem-el-vermut-a-salou/"
  },
  {
-  "name": "Split Underground (Festival of Wine, Delicacies and Entertainment)",
-  "city": "Split",
-  "country": "Croatia",
-  "start_date": "2026-12-12",
-  "end_date": "2026-12-13",
-  "month": "December",
-  "dates_confirmed": false,
-  "recurs": "yearly",
-  "kinds": "Wine festivals",
-  "focus": "Regional wines, spirits, gourmet delicacies",
-  "free_entry": false,
-  "page_url": "https://tablejourney.com/croatia/split/festivals/split-underground/"
- },
- {
-  "name": "Smorgasburg LA",
-  "city": "Los Angeles",
-  "country": "United States",
-  "start_date": "2026-12-13",
-  "end_date": "2026-12-13",
-  "month": "December",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "Beer festivals",
-  "focus": "Multi-cuisine food market",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/united-states/los-angeles/festivals/smorgasburg-la-season/"
- },
- {
-  "name": "Mérida en Domingo",
-  "city": "Mérida",
-  "country": "Mexico",
-  "start_date": "2026-12-13",
-  "end_date": "2026-12-13",
-  "month": "December",
-  "dates_confirmed": false,
-  "recurs": "yearly",
-  "kinds": "",
-  "focus": "Marquesitas, panuchos, antojitos",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/mexico/merida/festivals/merida-en-domingo/"
- },
- {
-  "name": "Lucia (Lussekatter Saffron Bun Day)",
-  "city": "Stockholm",
-  "country": "Sweden",
-  "start_date": "2026-12-13",
-  "end_date": "2026-12-13",
-  "month": "December",
-  "dates_confirmed": true,
-  "recurs": "yearly",
-  "kinds": "",
-  "focus": "Saffron buns (lussekatter) and glögg",
-  "free_entry": true,
-  "page_url": "https://tablejourney.com/sweden/stockholm/festivals/lucia-bread/"
- },
- {
-  "name": "Sanford Food Truck Fiesta",
+  "name": "Audubon Park Community Market Monday",
   "city": "Orlando",
   "country": "United States",
-  "start_date": "2026-12-13",
-  "end_date": "2026-12-13",
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-14",
   "month": "December",
   "dates_confirmed": false,
   "recurs": "yearly",
-  "kinds": "Street food festivals",
-  "focus": "Central Florida food trucks",
+  "kinds": "Street food festivals; Coffee and tea festivals",
+  "focus": "Food trucks, prepared food, live music",
   "free_entry": true,
-  "page_url": "https://tablejourney.com/united-states/orlando/festivals/sanford-food-truck-fiesta/"
+  "page_url": "https://tablejourney.com/united-states/orlando/festivals/audubon-park-market-festival/"
+ },
+ {
+  "name": "Vaquería de la Ciudad",
+  "city": "Mérida",
+  "country": "Mexico",
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-14",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Yucatán dance + marquesita carts",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/mexico/merida/festivals/vaqueria-yucatan-plaza-grande/"
  },
  {
   "name": "WorldFood Istanbul",
@@ -2028,6 +1692,62 @@
   "focus": "Turkish and international chef competitions",
   "free_entry": false,
   "page_url": "https://tablejourney.com/turkey/istanbul/festivals/istanbul-gastronomy-festival/"
+ },
+ {
+  "name": "Street Food Thursday at Markthalle Neun",
+  "city": "Berlin",
+  "country": "Germany",
+  "start_date": "2026-12-17",
+  "end_date": "2026-12-17",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Street food festivals",
+  "focus": "Street food from chefs and cooks without their own restaurant",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/germany/berlin/festivals/street-food-thursday-series/"
+ },
+ {
+  "name": "Kilkenny Farmers Market",
+  "city": "Kilkenny",
+  "country": "Ireland",
+  "start_date": "2026-12-17",
+  "end_date": "2026-12-17",
+  "month": "December",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "Cheese festivals",
+  "focus": "",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/ireland/kilkenny/festivals/kilkenny-farmers-market-weekly/"
+ },
+ {
+  "name": "Mahon Point Farmers' Market",
+  "city": "Cork",
+  "country": "Ireland",
+  "start_date": "2026-12-17",
+  "end_date": "2026-12-17",
+  "month": "December",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "Street food festivals",
+  "focus": "Local producers, organic food and street food stalls",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/ireland/cork/festivals/mahon-point-summer-market/"
+ },
+ {
+  "name": "Veggie Thursday (Donderdag Veggiedag)",
+  "city": "Ghent",
+  "country": "Belgium",
+  "start_date": "2026-12-17",
+  "end_date": "2026-12-17",
+  "month": "December",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "Vegan and vegetarian festivals",
+  "focus": "",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/belgium/ghent/festivals/veggie-thursday-ghent/"
  },
  {
   "name": "Het Amsterdamse Winterparadijs",
@@ -2086,6 +1806,34 @@
   "page_url": "https://tablejourney.com/united-states/fort-collins/festivals/fort-collins-foodie-walk/"
  },
  {
+  "name": "Codfish Days (Dani bakalara)",
+  "city": "Dubrovnik",
+  "country": "Croatia",
+  "start_date": "2026-12-18",
+  "end_date": "2026-12-24",
+  "month": "December",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "Christmas markets",
+  "focus": "Bakalar (salt cod)",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/croatia/dubrovnik/festivals/codfish-days/"
+ },
+ {
+  "name": "Festival del Pastel Cartagenero",
+  "city": "Cartagena",
+  "country": "Colombia",
+  "start_date": "2026-12-18",
+  "end_date": "2026-12-18",
+  "month": "December",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Pasteles cartageneros of pork and chicken",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/colombia/cartagena/festivals/festival-del-pastel-cartagenero/"
+ },
+ {
   "name": "Handmade in Brugge MAKERSmarkt",
   "city": "Bruges",
   "country": "Belgium",
@@ -2098,6 +1846,48 @@
   "focus": "Local produce, handmade gifts and coffee with a treat",
   "free_entry": true,
   "page_url": "https://tablejourney.com/belgium/bruges/festivals/handmade-in-brugge-makersmarkt/"
+ },
+ {
+  "name": "Forsyth Farmers' Market (Weekly)",
+  "city": "Savannah",
+  "country": "United States",
+  "start_date": "2026-12-19",
+  "end_date": "2026-12-19",
+  "month": "December",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "Cheese festivals",
+  "focus": "Produce, pastured meats, local honey, dairy, bread and prepared foods",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/united-states/savannah/festivals/forsyth-farmers-market-festival/"
+ },
+ {
+  "name": "Mississippi Farmers Market Summer Season",
+  "city": "Jackson",
+  "country": "United States",
+  "start_date": "2026-12-19",
+  "end_date": "2026-12-19",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Mississippi-grown produce and artisan food",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/united-states/jackson/festivals/mississippi-farmers-market-seasonal/"
+ },
+ {
+  "name": "Ybor City Saturday Market",
+  "city": "Tampa",
+  "country": "United States",
+  "start_date": "2026-12-19",
+  "end_date": "2026-12-19",
+  "month": "December",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Local produce, baked goods and gourmet foods",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/united-states/tampa/festivals/ybor-saturday-market-festival/"
  },
  {
   "name": "Shuck Hatteras Oyster Festival",
@@ -2128,6 +1918,34 @@
   "page_url": "https://tablejourney.com/indonesia/bali/festivals/denpasar-festival/"
  },
  {
+  "name": "Sparkling Wine Festival",
+  "city": "Tbilisi",
+  "country": "Georgia",
+  "start_date": "2026-12-19",
+  "end_date": "2026-12-19",
+  "month": "December",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "Wine festivals",
+  "focus": "Georgian sparkling wines: traditional method, Charmat, pét-nat and frizzante",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/georgia/tbilisi/festivals/sparkling-wine-festival/"
+ },
+ {
+  "name": "Smorgasburg LA",
+  "city": "Los Angeles",
+  "country": "United States",
+  "start_date": "2026-12-20",
+  "end_date": "2026-12-20",
+  "month": "December",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "Beer festivals",
+  "focus": "Multi-cuisine food market",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/united-states/los-angeles/festivals/smorgasburg-la-season/"
+ },
+ {
   "name": "Feria de Santo Tomas",
   "city": "Bilbao",
   "country": "Spain",
@@ -2140,6 +1958,20 @@
   "focus": "Talo, txistorra, txakoli, farm market",
   "free_entry": true,
   "page_url": "https://tablejourney.com/spain/bilbao/festivals/san-tomas-bilbao/"
+ },
+ {
+  "name": "Mérida en Domingo",
+  "city": "Mérida",
+  "country": "Mexico",
+  "start_date": "2026-12-20",
+  "end_date": "2026-12-20",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Marquesitas, panuchos, antojitos",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/mexico/merida/festivals/merida-en-domingo/"
  },
  {
   "name": "Bodrum Mandarin Festival (Bodrum Mandalin Festivali)",
@@ -2448,6 +2280,20 @@
   "focus": "Oysters",
   "free_entry": false,
   "page_url": "https://tablejourney.com/united-states/tampa/festivals/tampa-oyster-fest/"
+ },
+ {
+  "name": "Sanford Food Truck Fiesta",
+  "city": "Orlando",
+  "country": "United States",
+  "start_date": "2027-01-10",
+  "end_date": "2027-01-10",
+  "month": "January",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Street food festivals",
+  "focus": "Central Florida food trucks",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/united-states/orlando/festivals/sanford-food-truck-fiesta/"
  },
  {
   "name": "Oakland Little Saigon Tet Festival",
@@ -3066,6 +2912,20 @@
   "page_url": "https://tablejourney.com/united-states/providence/festivals/providence-restaurant-weeks-winter/"
  },
  {
+  "name": "Festival del Frito Cartagenero",
+  "city": "Cartagena",
+  "country": "Colombia",
+  "start_date": "2027-01-24",
+  "end_date": "2027-02-02",
+  "month": "January",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Fritos: arepa de huevo, carimañola, empanada de carne, arepita dulce, buñuelito de fríjol",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/colombia/cartagena/festivals/festival-del-frito-cartagenero/"
+ },
+ {
   "name": "Millésime Bio",
   "city": "Montpellier",
   "country": "France",
@@ -3360,6 +3220,20 @@
   "page_url": "https://tablejourney.com/united-states/st-louis/festivals/taste-of-soulard/"
  },
  {
+  "name": "Wine&Siena, Capolavori del gusto",
+  "city": "Siena",
+  "country": "Italy",
+  "start_date": "2027-01-30",
+  "end_date": "2027-02-01",
+  "month": "January",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "Wine festivals",
+  "focus": "Wines and fine food selected by The WineHunter",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/italy/siena/festivals/wine-and-siena/"
+ },
+ {
   "name": "Burns Night Suppers (Edinburgh)",
   "city": "Edinburgh",
   "country": "United Kingdom",
@@ -3402,6 +3276,20 @@
   "page_url": "https://tablejourney.com/united-states/st-augustine/festivals/ancient-city-chili-classic/"
  },
  {
+  "name": "Festival del Ceviche y Aguachile",
+  "city": "Puerto Vallarta",
+  "country": "Mexico",
+  "start_date": "2027-01-31",
+  "end_date": "2027-01-31",
+  "month": "January",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Ceviche and aguachile from local restaurants, craft drinks",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/mexico/puerto-vallarta/festivals/festival-del-ceviche-y-aguachile/"
+ },
+ {
   "name": "Madrid Fusion Alimentos de Espana",
   "city": "Madrid",
   "country": "Spain",
@@ -3414,6 +3302,20 @@
   "focus": "Spanish gastronomy, world chef gathering",
   "free_entry": false,
   "page_url": "https://tablejourney.com/spain/madrid/festivals/madrid-fusion/"
+ },
+ {
+  "name": "Hilton Head Island Gullah Celebration",
+  "city": "Hilton Head Island",
+  "country": "United States",
+  "start_date": "2027-02-01",
+  "end_date": "2027-02-28",
+  "month": "February",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "Barbecue festivals",
+  "focus": "Traditional Gullah food, from an old-fashioned breakfast to a cook-off",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/united-states/hilton-head/festivals/hilton-head-island-gullah-celebration/"
  },
  {
   "name": "Xiasha Poon Choi Feast",
@@ -3624,6 +3526,34 @@
   "focus": "Chinese, Vietnamese and Korean food events",
   "free_entry": true,
   "page_url": "https://tablejourney.com/ireland/dublin/festivals/dublin-lunar-new-year-festival/"
+ },
+ {
+  "name": "Days of Šporki Makaruli for the Festivity of St. Blaise",
+  "city": "Dubrovnik",
+  "country": "Croatia",
+  "start_date": "2027-02-03",
+  "end_date": "2027-02-07",
+  "month": "February",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Šporki makaruli",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/croatia/dubrovnik/festivals/days-of-sporki-makaruli/"
+ },
+ {
+  "name": "Puerto Vallarta Chili Cook-Off",
+  "city": "Puerto Vallarta",
+  "country": "Mexico",
+  "start_date": "2027-02-03",
+  "end_date": "2027-02-03",
+  "month": "February",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "Barbecue festivals",
+  "focus": "Chili, with food and drink vendors",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/mexico/puerto-vallarta/festivals/puerto-vallarta-chili-cook-off/"
  },
  {
   "name": "Sapporo Snow Festival",
@@ -4788,6 +4718,20 @@
   "page_url": "https://tablejourney.com/italy/bologna/festivals/slow-wine-fair-bologna/"
  },
  {
+  "name": "Hilton Head Island Seafood Festival",
+  "city": "Hilton Head Island",
+  "country": "United States",
+  "start_date": "2027-02-22",
+  "end_date": "2027-02-27",
+  "month": "February",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "Seafood festivals; Barbecue festivals",
+  "focus": "Atlantic seafood, oyster roasts and Southern barbecue",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/united-states/hilton-head/festivals/hilton-head-island-seafood-festival/"
+ },
+ {
   "name": "Santa Fe Restaurant Week",
   "city": "Santa Fe",
   "country": "United States",
@@ -4800,6 +4744,20 @@
   "focus": "Multi-course prix-fixe across 40-plus restaurants",
   "free_entry": true,
   "page_url": "https://tablejourney.com/united-states/santa-fe/festivals/santa-fe-restaurant-week/"
+ },
+ {
+  "name": "Cầu Bông Festival, Trà Quế Vegetable Village",
+  "city": "Hoi An",
+  "country": "Vietnam",
+  "start_date": "2027-02-22",
+  "end_date": "2027-02-22",
+  "month": "February",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Harvest festivals",
+  "focus": "Trà Quế vegetables and herbs, rustic village dishes",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/vietnam/hoi-an/festivals/tra-que-cau-bong-festival/"
  },
  {
   "name": "VINARIA International Wine Fair",
@@ -5376,6 +5334,20 @@
   "page_url": "https://tablejourney.com/china/hangzhou/festivals/wengjiashan-calling-the-mountain/"
  },
  {
+  "name": "Vinoma Fest",
+  "city": "Puerto Vallarta",
+  "country": "Mexico",
+  "start_date": "2027-03-04",
+  "end_date": "2027-03-06",
+  "month": "March",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Wine festivals; Food and wine festivals",
+  "focus": "Wine and food pairings by guest chefs",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/mexico/puerto-vallarta/festivals/vinoma-fest/"
+ },
+ {
   "name": "Melbourne Food and Wine Festival",
   "city": "Melbourne",
   "country": "Australia",
@@ -5712,6 +5684,20 @@
   "page_url": "https://tablejourney.com/france/paris/festivals/barbecue-expo/"
  },
  {
+  "name": "Damajuana Raicilla Fest",
+  "city": "Puerto Vallarta",
+  "country": "Mexico",
+  "start_date": "2027-03-12",
+  "end_date": "2027-03-14",
+  "month": "March",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Raicilla tastings with local producers",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/mexico/puerto-vallarta/festivals/damajuana-raicilla-fest/"
+ },
+ {
   "name": "Northern Wine Festival",
   "city": "Liverpool",
   "country": "United Kingdom",
@@ -5780,6 +5766,20 @@
   "focus": "Irish produce dinners around the national holiday",
   "free_entry": true,
   "page_url": "https://tablejourney.com/ireland/dublin/festivals/st-patricks-festival-dublin/"
+ },
+ {
+  "name": "PVR Festival de Micheladas",
+  "city": "Puerto Vallarta",
+  "country": "Mexico",
+  "start_date": "2027-03-13",
+  "end_date": "2027-03-14",
+  "month": "March",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Micheladas and coastal food",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/mexico/puerto-vallarta/festivals/pvr-festival-de-micheladas/"
  },
  {
   "name": "Ueno Sakura Matsuri",
@@ -5964,6 +5964,20 @@
   "page_url": "https://tablejourney.com/france/lyon/festivals/salon-mer-et-vigne-lyon/"
  },
  {
+  "name": "Festa di San Giuseppe",
+  "city": "Siena",
+  "country": "Italy",
+  "start_date": "2027-03-19",
+  "end_date": "2027-03-19",
+  "month": "March",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Frittelle di San Giuseppe (rice fritters) and sweets",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/italy/siena/festivals/festa-di-san-giuseppe/"
+ },
+ {
   "name": "Taste Washington",
   "city": "Seattle",
   "country": "United States",
@@ -6034,6 +6048,20 @@
   "page_url": "https://tablejourney.com/poland/warsaw/festivals/jarmark-wielkanocny-nikidw/"
  },
  {
+  "name": "Hilton Head Wingfest",
+  "city": "Hilton Head Island",
+  "country": "United States",
+  "start_date": "2027-03-20",
+  "end_date": "2027-03-20",
+  "month": "March",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Wings from local kitchens",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/united-states/hilton-head/festivals/hilton-head-wingfest/"
+ },
+ {
   "name": "Auckland Food Expo",
   "city": "Auckland",
   "country": "New Zealand",
@@ -6046,6 +6074,20 @@
   "focus": "Artisan food and drink producers, tastings, cooking demonstrations, workshops",
   "free_entry": false,
   "page_url": "https://tablejourney.com/new-zealand/auckland/festivals/auckland-food-expo/"
+ },
+ {
+  "name": "Cẩm Nam Sticky Corn Festival",
+  "city": "Hoi An",
+  "country": "Vietnam",
+  "start_date": "2027-03-20",
+  "end_date": "2027-03-21",
+  "month": "March",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Wine festivals",
+  "focus": "Sticky corn dishes, corn wine, bánh đập, hến trộn, cao lầu",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/vietnam/hoi-an/festivals/cam-nam-sticky-corn-festival/"
  },
  {
   "name": "Food From The Soul Festival",
@@ -6088,6 +6130,20 @@
   "focus": "Cocktails, bartender events and bar discounts",
   "free_entry": false,
   "page_url": "https://tablejourney.com/united-kingdom/london/festivals/london-cocktail-week/"
+ },
+ {
+  "name": "Hilton Head Island Wine and Food Festival",
+  "city": "Hilton Head Island",
+  "country": "United States",
+  "start_date": "2027-03-25",
+  "end_date": "2027-04-04",
+  "month": "March",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "Wine festivals; Food and wine festivals",
+  "focus": "Wine tastings with Lowcountry cuisine from regional kitchens",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/united-states/hilton-head/festivals/hilton-head-island-wine-and-food-festival/"
  },
  {
   "name": "China Food & Drinks Life Festival",
@@ -6312,6 +6368,20 @@
   "focus": "Margaritas from local bars and restaurants",
   "free_entry": false,
   "page_url": "https://tablejourney.com/united-states/san-antonio/festivals/san-antonio-margarita-festival/"
+ },
+ {
+  "name": "Festival del Dulce y Comida Típica Cartagenera",
+  "city": "Cartagena",
+  "country": "Colombia",
+  "start_date": "2027-03-28",
+  "end_date": "2027-04-05",
+  "month": "March",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Traditional sweets such as dulce de coco, and typical Cartagena food",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/colombia/cartagena/festivals/festival-del-dulce-y-comida-tipica-cartagenera/"
  },
  {
   "name": "Dyngus Day Buffalo",
@@ -6880,7 +6950,7 @@
   "start_date": "2027-04-09",
   "end_date": "2027-04-19",
   "month": "April",
-  "dates_confirmed": true,
+  "dates_confirmed": false,
   "recurs": "yearly",
   "kinds": "Restaurant weeks",
   "focus": "Prix-fixe lunch and dinner menus citywide",
@@ -6928,6 +6998,20 @@
   "focus": "Burgers",
   "free_entry": "",
   "page_url": "https://tablejourney.com/colombia/medellin/festivals/burgerville-medellin/"
+ },
+ {
+  "name": "Festival Ñam",
+  "city": "Santiago",
+  "country": "Chile",
+  "start_date": "2027-04-09",
+  "end_date": "2027-04-11",
+  "month": "April",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Wine festivals",
+  "focus": "Chilean food, cocktails and wine",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/chile/santiago/festivals/festival-nam/"
  },
  {
   "name": "Myrtle Beach Food Truck & Music Festival",
@@ -7012,6 +7096,20 @@
   "focus": "Craft beer",
   "free_entry": "",
   "page_url": "https://tablejourney.com/united-states/portland/festivals/oregon-otter-beer-festival/"
+ },
+ {
+  "name": "Vendimia Fest",
+  "city": "Santiago",
+  "country": "Chile",
+  "start_date": "2027-04-10",
+  "end_date": "2027-04-11",
+  "month": "April",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Wine festivals; Harvest festivals",
+  "focus": "Chilean wine",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/chile/santiago/festivals/vendimia-fest/"
  },
  {
   "name": "Vinitaly",
@@ -7544,6 +7642,20 @@
   "focus": "Valley restaurants, wine and cocktails",
   "free_entry": false,
   "page_url": "https://tablejourney.com/united-states/scottsdale/festivals/the-original-taste/"
+ },
+ {
+  "name": "Chefs X Los Cabos",
+  "city": "Cabo San Lucas",
+  "country": "Mexico",
+  "start_date": "2027-04-17",
+  "end_date": "2027-04-17",
+  "month": "April",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Dishes cooked live by chefs of the region with ingredients from local producers",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/mexico/cabo-san-lucas/festivals/chefs-x-los-cabos/"
  },
  {
   "name": "Tampa Bay Empanada Festival",
@@ -8106,6 +8218,20 @@
   "page_url": "https://tablejourney.com/united-states/bozeman/festivals/downtown-bozeman-restaurant-week/"
  },
  {
+  "name": "King's Day",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "start_date": "2027-04-27",
+  "end_date": "2027-04-27",
+  "month": "April",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/netherlands/amsterdam/festivals/kings-day/"
+ },
+ {
   "name": "Charlotte Wine and Food Week",
   "city": "Charlotte",
   "country": "United States",
@@ -8113,7 +8239,7 @@
   "end_date": "2027-05-01",
   "month": "April",
   "dates_confirmed": false,
-  "recurs": "yearly",
+  "recurs": "every two years",
   "kinds": "Wine festivals; Food and wine festivals",
   "focus": "Wine and food",
   "free_entry": false,
@@ -8754,7 +8880,7 @@
   "city": "Madrid",
   "country": "Spain",
   "start_date": "2027-05-07",
-  "end_date": "2027-05-17",
+  "end_date": "2027-05-16",
   "month": "May",
   "dates_confirmed": false,
   "recurs": "yearly",
@@ -9042,6 +9168,20 @@
   "focus": "Vegan world food caterers and food and drink stalls",
   "free_entry": false,
   "page_url": "https://tablejourney.com/united-kingdom/liverpool/festivals/merseyside-vegan-festival/"
+ },
+ {
+  "name": "New Wine Festival",
+  "city": "Tbilisi",
+  "country": "Georgia",
+  "start_date": "2027-05-08",
+  "end_date": "2027-05-08",
+  "month": "May",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Wine festivals; Harvest festivals",
+  "focus": "Georgian wines of the latest harvest, qvevri wine",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/georgia/tbilisi/festivals/new-wine-festival/"
  },
  {
   "name": "Burren Slow Food Festival",
@@ -9576,6 +9716,20 @@
   "page_url": "https://tablejourney.com/united-states/raleigh/festivals/artsplosure/"
  },
  {
+  "name": "Restaurant Week by Vallarta Lifestyles",
+  "city": "Puerto Vallarta",
+  "country": "Mexico",
+  "start_date": "2027-05-15",
+  "end_date": "2027-06-10",
+  "month": "May",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Restaurant weeks",
+  "focus": "Three-course menus at reduced prices",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/mexico/puerto-vallarta/festivals/restaurant-week/"
+ },
+ {
   "name": "Eastern Market Flower Day",
   "city": "Detroit",
   "country": "United States",
@@ -10024,6 +10178,20 @@
   "page_url": "https://tablejourney.com/mexico/merida/festivals/noche-blanca-merida/"
  },
  {
+  "name": "Hội An Đông Folk Cake Day (Ngày hội bánh dân gian)",
+  "city": "Hoi An",
+  "country": "Vietnam",
+  "start_date": "2027-05-22",
+  "end_date": "2027-05-22",
+  "month": "May",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Quảng folk cakes: bánh bèo, bánh đập, bánh ít lá gai, bánh tổ, bánh xèo",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/vietnam/hoi-an/festivals/hoi-an-dong-folk-cake-day/"
+ },
+ {
   "name": "Tampa Bay BBQ Festival",
   "city": "St. Petersburg",
   "country": "United States",
@@ -10274,6 +10442,20 @@
   "focus": "Specials and prix fixe menus at Wellfleet restaurants",
   "free_entry": true,
   "page_url": "https://tablejourney.com/united-states/cape-cod/festivals/wellfleet-restaurant-week/"
+ },
+ {
+  "name": "Arte Culinaria",
+  "city": "Cabo San Lucas",
+  "country": "Mexico",
+  "start_date": "2027-05-27",
+  "end_date": "2027-05-31",
+  "month": "May",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Internationally celebrated chefs with Mexico's leading cooks",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/mexico/cabo-san-lucas/festivals/arte-culinaria/"
  },
  {
   "name": "Howth Maritime and Seafood Festival",
@@ -12236,6 +12418,20 @@
   "page_url": "https://tablejourney.com/slovenia/ljubljana/festivals/ljubljana-wine-route-summer/"
  },
  {
+  "name": "Mondial de la Biere",
+  "city": "Montreal",
+  "country": "Canada",
+  "start_date": "2027-06-20",
+  "end_date": "2027-06-22",
+  "month": "June",
+  "dates_confirmed": false,
+  "recurs": "every two years",
+  "kinds": "Beer festivals",
+  "focus": "Beer",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/canada/montreal/festivals/mondial-de-la-biere/"
+ },
+ {
   "name": "Egg Rolls, Egg Creams and Empanadas Festival",
   "city": "New York City",
   "country": "United States",
@@ -13620,6 +13816,34 @@
   "focus": "Fresh East Coast oysters from visiting oyster farms",
   "free_entry": true,
   "page_url": "https://tablejourney.com/united-states/stowe/festivals/spruce-peak-oyster-festival/"
+ },
+ {
+  "name": "Folk Cake and Handicraft Days, Sông Hoài Square",
+  "city": "Hoi An",
+  "country": "Vietnam",
+  "start_date": "2027-07-10",
+  "end_date": "2027-07-19",
+  "month": "July",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Folk cakes of Hội An and Quảng Nam, local and regional food",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/vietnam/hoi-an/festivals/hoi-an-folk-cake-and-handicraft-day/"
+ },
+ {
+  "name": "Limoni in Festa",
+  "city": "Sorrento",
+  "country": "Italy",
+  "start_date": "2027-07-10",
+  "end_date": "2027-07-11",
+  "month": "July",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Lemon dishes and local produce",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/italy/sorrento/festivals/limoni-in-festa/"
  },
  {
   "name": "Taste of Buffalo",
@@ -15008,6 +15232,20 @@
   "page_url": "https://tablejourney.com/ecuador/quito/festivals/hueca-fest-quito/"
  },
  {
+  "name": "Vail Wine Classic",
+  "city": "Vail",
+  "country": "United States",
+  "start_date": "2027-08-03",
+  "end_date": "2027-08-05",
+  "month": "August",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Wine festivals",
+  "focus": "Wine, brews and spirits, with paired lunches and dinners",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/united-states/vail/festivals/vail-wine-classic/"
+ },
+ {
   "name": "Fire Feast at Pitney Meadows Community Farm",
   "city": "Saratoga Springs",
   "country": "United States",
@@ -15048,20 +15286,6 @@
   "focus": "Spanish and Mexican",
   "free_entry": true,
   "page_url": "https://tablejourney.com/united-states/santa-barbara/festivals/old-spanish-days-fiesta-mercado/"
- },
- {
-  "name": "Vail Wine Classic",
-  "city": "Vail",
-  "country": "United States",
-  "start_date": "2027-08-04",
-  "end_date": "2027-08-06",
-  "month": "August",
-  "dates_confirmed": false,
-  "recurs": "yearly",
-  "kinds": "Wine festivals",
-  "focus": "Wine, brews and spirits, with paired lunches and dinners",
-  "free_entry": false,
-  "page_url": "https://tablejourney.com/united-states/vail/festivals/vail-wine-classic/"
  },
  {
   "name": "Festa da Broa de Avintes",
@@ -15888,6 +16112,20 @@
   "focus": "North Sea fish and seafood",
   "free_entry": "",
   "page_url": "https://tablejourney.com/belgium/bruges/festivals/zeebrugge-visserijfeesten/"
+ },
+ {
+  "name": "Panigyri of Panagia Episkopi",
+  "city": "Santorini",
+  "country": "Greece",
+  "start_date": "2027-08-15",
+  "end_date": "2027-08-15",
+  "month": "August",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Wine festivals",
+  "focus": "Village feast food: fava, beans and local wine",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/greece/santorini/festivals/panagia-episkopi-panigyri/"
  },
  {
   "name": "Traverse City Food & Wine",
@@ -18368,6 +18606,20 @@
   "page_url": "https://tablejourney.com/united-states/oklahoma-city/festivals/oklahoma-state-fair/"
  },
  {
+  "name": "La Gran Fonda de Chile",
+  "city": "Santiago",
+  "country": "Chile",
+  "start_date": "2027-09-16",
+  "end_date": "2027-09-19",
+  "month": "September",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Beer festivals; Street food festivals",
+  "focus": "Fiestas Patrias food and drink",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/chile/santiago/festivals/la-gran-fonda-de-chile/"
+ },
+ {
   "name": "Fresno Greek Fest",
   "city": "Fresno",
   "country": "United States",
@@ -19376,6 +19628,20 @@
   "page_url": "https://tablejourney.com/united-states/baltimore/festivals/pigtown-festival/"
  },
  {
+  "name": "Korean Food Event in Hội An",
+  "city": "Hoi An",
+  "country": "Vietnam",
+  "start_date": "2027-09-25",
+  "end_date": "2027-09-26",
+  "month": "September",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Korean food: tteokbokki, kimbap, dalgona, Korean noodles",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/vietnam/hoi-an/festivals/korean-food-event-hoi-an/"
+ },
+ {
   "name": "Oktoberfest Artesanal",
   "city": "Medellín",
   "country": "Colombia",
@@ -19514,20 +19780,6 @@
   "focus": "Jay vegan food",
   "free_entry": true,
   "page_url": "https://tablejourney.com/thailand/phuket/festivals/phuket-vegetarian-festival/"
- },
- {
-  "name": "Terra Madre Salone del Gusto",
-  "city": "Turin",
-  "country": "Italy",
-  "start_date": "2027-09-30",
-  "end_date": "2027-10-03",
-  "month": "September",
-  "dates_confirmed": false,
-  "recurs": "yearly",
-  "kinds": "",
-  "focus": "Slow Food, global biodiversity",
-  "free_entry": "",
-  "page_url": "https://tablejourney.com/italy/turin/festivals/salone-del-gusto-terra-madre/"
  },
  {
   "name": "Bourbon and Beyond",
@@ -20314,6 +20566,20 @@
   "page_url": "https://tablejourney.com/united-states/louisville/festivals/louisville-taco-festival/"
  },
  {
+  "name": "Tbilisoba",
+  "city": "Tbilisi",
+  "country": "Georgia",
+  "start_date": "2027-10-02",
+  "end_date": "2027-10-03",
+  "month": "October",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Wine festivals; Street food festivals; Cheese festivals",
+  "focus": "Georgian food, cheese, wine and street food",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/georgia/tbilisi/festivals/tbilisoba/"
+ },
+ {
   "name": "GastroAntep International Gaziantep Gastronomy Festival",
   "city": "Gaziantep",
   "country": "Turkey",
@@ -20482,6 +20748,20 @@
   "page_url": "https://tablejourney.com/united-states/savannah/festivals/savannah-oktoberfest-plant-riverside/"
  },
  {
+  "name": "Vallarta Nayarit Gastronómica",
+  "city": "Puerto Vallarta",
+  "country": "Mexico",
+  "start_date": "2027-10-03",
+  "end_date": "2027-10-06",
+  "month": "October",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Chef talks, guest chefs and new Mexican cooking",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/mexico/puerto-vallarta/festivals/vallarta-nayarit-gastronomica/"
+ },
+ {
   "name": "San Sebastian Gastronomika",
   "city": "San Sebastián",
   "country": "Spain",
@@ -20522,6 +20802,20 @@
   "focus": "Chef events, food start-ups, tastings",
   "free_entry": false,
   "page_url": "https://tablejourney.com/germany/berlin/festivals/berlin-food-week/"
+ },
+ {
+  "name": "Good Food Festival Dubrovnik",
+  "city": "Dubrovnik",
+  "country": "Croatia",
+  "start_date": "2027-10-05",
+  "end_date": "2027-10-18",
+  "month": "October",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Wine festivals; Street food festivals",
+  "focus": "Dubrovnik and Mediterranean food, local products and wine",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/croatia/dubrovnik/festivals/good-food-festival-dubrovnik/"
  },
  {
   "name": "Durga Puja in Chittaranjan Park",
@@ -20762,6 +21056,20 @@
   "page_url": "https://tablejourney.com/united-states/new-orleans/festivals/crescent-city-blues-bbq-festival/"
  },
  {
+  "name": "Feria Gastronómica Festival del Patacón",
+  "city": "Cartagena",
+  "country": "Colombia",
+  "start_date": "2027-10-08",
+  "end_date": "2027-10-10",
+  "month": "October",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Patacón, fried and smashed green plantain",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/colombia/cartagena/festivals/festival-del-patacon/"
+ },
+ {
   "name": "Great American Beer Festival",
   "city": "Denver",
   "country": "United States",
@@ -20811,7 +21119,7 @@
   "end_date": "2027-10-13",
   "month": "October",
   "dates_confirmed": true,
-  "recurs": "yearly",
+  "recurs": "every two years",
   "kinds": "",
   "focus": "Global food and beverage trade, 10 trade shows",
   "free_entry": "",
@@ -21406,6 +21714,20 @@
   "page_url": "https://tablejourney.com/united-states/los-angeles/festivals/taste-of-soul/"
  },
  {
+  "name": "Historic Bluffton Arts and Seafood Festival",
+  "city": "Hilton Head Island",
+  "country": "United States",
+  "start_date": "2027-10-16",
+  "end_date": "2027-10-17",
+  "month": "October",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "Seafood festivals",
+  "focus": "Locally harvested seafood and Lowcountry cuisine",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/united-states/hilton-head/festivals/historic-bluffton-arts-and-seafood-festival/"
+ },
+ {
   "name": "Holy Trinity Armenian Food Bazaar",
   "city": "Fresno",
   "country": "United States",
@@ -21670,6 +21992,20 @@
   "focus": "Wine tastings, masterclasses and wine hospitality in bars, enoteche, restaurants and hotels",
   "free_entry": true,
   "page_url": "https://tablejourney.com/italy/milan/festivals/milano-wine-week/"
+ },
+ {
+  "name": "Serbotel",
+  "city": "Nantes",
+  "country": "France",
+  "start_date": "2027-10-17",
+  "end_date": "2027-10-20",
+  "month": "October",
+  "dates_confirmed": true,
+  "recurs": "every two years",
+  "kinds": "Chocolate and dessert festivals",
+  "focus": "Professional bakery, pastry and restaurant trades",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/france/nantes/festivals/serbotel/"
  },
  {
   "name": "Blind School Diwali Mela (Blind Relief Association Diwali Bazaar)",
@@ -22104,6 +22440,20 @@
   "focus": "",
   "free_entry": false,
   "page_url": "https://tablejourney.com/japan/osaka/festivals/washu-fes-osaka/"
+ },
+ {
+  "name": "New Small Wineries on the Big Arena",
+  "city": "Tbilisi",
+  "country": "Georgia",
+  "start_date": "2027-10-23",
+  "end_date": "2027-10-23",
+  "month": "October",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Wine festivals",
+  "focus": "Wines from new small Georgian wineries",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/georgia/tbilisi/festivals/new-small-wineries-big-arena/"
  },
  {
   "name": "Hanal Pixán (Festival de las Ánimas)",
@@ -22608,6 +22958,20 @@
   "focus": "Wild greens",
   "free_entry": "",
   "page_url": "https://tablejourney.com/south-korea/jeju/festivals/aewol-chwinamul-festival/"
+ },
+ {
+  "name": "Feast of Agios Averkios",
+  "city": "Santorini",
+  "country": "Greece",
+  "start_date": "2027-10-31",
+  "end_date": "2027-10-31",
+  "month": "October",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Wine festivals",
+  "focus": "Santorini wine",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/greece/santorini/festivals/agios-averkios-wine-feast/"
  },
  {
   "name": "Taste of the Bay",
@@ -23324,6 +23688,20 @@
   "page_url": "https://tablejourney.com/united-states/st-petersburg/festivals/savor-st-pete-food-wine-festival/"
  },
  {
+  "name": "The Grill Festival",
+  "city": "Puerto Vallarta",
+  "country": "Mexico",
+  "start_date": "2027-11-06",
+  "end_date": "2027-11-07",
+  "month": "November",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Barbecue festivals",
+  "focus": "Grilling, barbecue and fire cooking",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/mexico/puerto-vallarta/festivals/the-grill-festival/"
+ },
+ {
   "name": "Festa dei Morti",
   "city": "Palermo",
   "country": "Italy",
@@ -23520,6 +23898,20 @@
   "page_url": "https://tablejourney.com/poland/krakow/festivals/gesina-na-sw-marcina/"
  },
  {
+  "name": "Hilton Head Oyster Festival",
+  "city": "Hilton Head Island",
+  "country": "United States",
+  "start_date": "2027-11-12",
+  "end_date": "2027-11-13",
+  "month": "November",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "Seafood festivals",
+  "focus": "Steamed local oysters with Lowcountry boil and shrimp and grits",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/united-states/hilton-head/festivals/hilton-head-oyster-festival/"
+ },
+ {
   "name": "Sydney Cellar Door",
   "city": "Sydney",
   "country": "Australia",
@@ -23618,6 +24010,20 @@
   "page_url": "https://tablejourney.com/belgium/antwerp/festivals/billies-craft-beer-fest/"
  },
  {
+  "name": "Festival Gourmet International",
+  "city": "Puerto Vallarta",
+  "country": "Mexico",
+  "start_date": "2027-11-12",
+  "end_date": "2027-11-22",
+  "month": "November",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Guest chefs' menus, gourmet dinners and Mexican and international wines",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/mexico/puerto-vallarta/festivals/festival-gourmet-international/"
+ },
+ {
   "name": "Palm Springs Food & Wine Festival",
   "city": "Palm Springs",
   "country": "United States",
@@ -23700,6 +24106,20 @@
   "focus": "Bread and bakeries from the Boso Peninsula",
   "free_entry": "",
   "page_url": "https://tablejourney.com/japan/chiba/festivals/boso-bread-festival/"
+ },
+ {
+  "name": "Festival Gastronómico Mar y Vino",
+  "city": "Santiago",
+  "country": "Chile",
+  "start_date": "2027-11-13",
+  "end_date": "2027-11-14",
+  "month": "November",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Wine festivals; Seafood festivals",
+  "focus": "Fish, seafood and Maipo Valley wine",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/chile/santiago/festivals/festival-gastronomico-mar-y-vino/"
  },
  {
   "name": "Original Florida Key Lime Pie Festival",
@@ -24220,6 +24640,20 @@
   "page_url": "https://tablejourney.com/united-kingdom/london/festivals/eat-drink-festival-christmas/"
  },
  {
+  "name": "Bath Christmas Market",
+  "city": "Bath",
+  "country": "United Kingdom",
+  "start_date": "2027-11-26",
+  "end_date": "2027-12-13",
+  "month": "November",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Christmas markets; Wine festivals; Street food festivals",
+  "focus": "Artisan food and drink, mulled wine and street food among craft chalets",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/united-kingdom/bath/festivals/bath-christmas-market/"
+ },
+ {
   "name": "Salon Aux Vignobles ! Nantes",
   "city": "Nantes",
   "country": "France",
@@ -24318,6 +24752,20 @@
   "page_url": "https://tablejourney.com/mexico/guadalajara/festivals/libros-al-gusto-at-fil-guadalajara/"
  },
  {
+  "name": "Mercado de Natal do Campo Pequeno",
+  "city": "Lisbon",
+  "country": "Portugal",
+  "start_date": "2027-11-28",
+  "end_date": "2027-12-08",
+  "month": "November",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Christmas markets; Wine festivals; Food and wine festivals",
+  "focus": "Gourmet food, wine, design and crafts",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/portugal/lisbon/festivals/mercado-de-natal-campo-pequeno/"
+ },
+ {
   "name": "Salón Vinos Naturales Madrid",
   "city": "Madrid",
   "country": "Spain",
@@ -24388,6 +24836,20 @@
   "page_url": "https://tablejourney.com/united-states/portland/festivals/portland-night-market/"
  },
  {
+  "name": "Oh Bej Oh Bej",
+  "city": "Milan",
+  "country": "Italy",
+  "start_date": "2027-12-03",
+  "end_date": "2027-12-06",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Harvest festivals",
+  "focus": "Traditional sweets, panettone, roasted chestnuts and firunatt (smoked chestnuts)",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/italy/milan/festivals/oh-bej-oh-bej/"
+ },
+ {
   "name": "Arrowtown Long Table",
   "city": "Queenstown",
   "country": "New Zealand",
@@ -24428,6 +24890,20 @@
   "focus": "Champagne, wine, cheese and terroir products",
   "free_entry": true,
   "page_url": "https://tablejourney.com/belgium/bruges/festivals/festival-des-gourmandises-bruges/"
+ },
+ {
+  "name": "Salon Saveurs des Plaisirs Gourmands",
+  "city": "Paris",
+  "country": "France",
+  "start_date": "2027-12-03",
+  "end_date": "2027-12-06",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Regional products, fine grocery and French wines",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/france/paris/festivals/salon-saveurs-des-plaisirs-gourmands/"
  },
  {
   "name": "Tucson Tamal and Heritage Festival",
@@ -24500,6 +24976,48 @@
   "page_url": "https://tablejourney.com/canada/quebec-city/festivals/wine-and-spirits-market/"
  },
  {
+  "name": "Il Mercato nel Campo",
+  "city": "Siena",
+  "country": "Italy",
+  "start_date": "2027-12-04",
+  "end_date": "2027-12-08",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Sienese and Tuscan produce and traditional crafts",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/italy/siena/festivals/mercato-nel-campo/"
+ },
+ {
+  "name": "Sabor a Cabo",
+  "city": "Cabo San Lucas",
+  "country": "Mexico",
+  "start_date": "2027-12-04",
+  "end_date": "2027-12-04",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Beer festivals; Wine festivals; Food and wine festivals",
+  "focus": "Food, wine, beer and mezcal from Los Cabos and La Paz",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/mexico/cabo-san-lucas/festivals/sabor-a-cabo/"
+ },
+ {
+  "name": "Norsk Folkemuseum Christmas Fair",
+  "city": "Oslo",
+  "country": "Norway",
+  "start_date": "2027-12-05",
+  "end_date": "2027-12-13",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Christmas markets",
+  "focus": "Traditional Norwegian Christmas food, lefse, Christmas porridge, old-fashioned sweets, Christmas ale wort",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/norway/oslo/festivals/norsk-folkemuseum-christmas-fair-oslo/"
+ },
+ {
   "name": "Annapolis Chocolate Binge Festival",
   "city": "Annapolis",
   "country": "United States",
@@ -24540,5 +25058,173 @@
   "focus": "Avocado",
   "free_entry": true,
   "page_url": "https://tablejourney.com/mexico/puebla/festivals/feria-del-aguacate-san-pedro-benito-juarez/"
+ },
+ {
+  "name": "Fierucola dell'Immacolata",
+  "city": "Florence",
+  "country": "Italy",
+  "start_date": "2027-12-08",
+  "end_date": "2027-12-08",
+  "month": "December",
+  "dates_confirmed": true,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Tuscan organic smallholder produce",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/italy/florence/festivals/fierucola-dell-immacolata/"
+ },
+ {
+  "name": "National Street Food Festival",
+  "city": "Delhi",
+  "country": "India",
+  "start_date": "2027-12-10",
+  "end_date": "2027-12-12",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Street food festivals",
+  "focus": "Regional Indian street food from vendors in 27 states and union territories",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/india/delhi/festivals/national-street-food-festival/"
+ },
+ {
+  "name": "A Taste of Christmas at Adelaide Central Market",
+  "city": "Adelaide",
+  "country": "Australia",
+  "start_date": "2027-12-10",
+  "end_date": "2027-12-10",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Wine festivals",
+  "focus": "Seasonal tastings from Market traders and a pop-up wine bar",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/australia/adelaide/festivals/a-taste-of-christmas-central-market/"
+ },
+ {
+  "name": "Fête de l'Escalade",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "start_date": "2027-12-10",
+  "end_date": "2027-12-12",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Chocolate and dessert festivals",
+  "focus": "Chocolate cauldron with marzipan vegetables",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/switzerland/geneva/festivals/fete-de-l-escalade/"
+ },
+ {
+  "name": "Bordeaux Tasting Grand Cru Classes",
+  "city": "Bordeaux",
+  "country": "France",
+  "start_date": "2027-12-11",
+  "end_date": "2027-12-12",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Bordeaux Grand Cru and classed-growth tastings, masterclasses with chateaux winemakers",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/france/bordeaux/festivals/bordeaux-tasting-grand-cru-classes/"
+ },
+ {
+  "name": "Soupsköl at Wintersköl",
+  "city": "Aspen",
+  "country": "United States",
+  "start_date": "2027-12-11",
+  "end_date": "2027-12-11",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Soups from Roaring Fork Valley restaurants, judged by the public",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/united-states/aspen/festivals/soupskol/"
+ },
+ {
+  "name": "Wintersköl Beer Festival",
+  "city": "Aspen",
+  "country": "United States",
+  "start_date": "2027-12-11",
+  "end_date": "2027-12-11",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Beer festivals; Wine festivals",
+  "focus": "Regional beer, wine and spirits",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/united-states/aspen/festivals/winterskol-beer-festival/"
+ },
+ {
+  "name": "Split Underground (Festival of Wine, Delicacies and Entertainment)",
+  "city": "Split",
+  "country": "Croatia",
+  "start_date": "2027-12-11",
+  "end_date": "2027-12-12",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "Wine festivals",
+  "focus": "Regional wines, spirits, gourmet delicacies",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/croatia/split/festivals/split-underground/"
+ },
+ {
+  "name": "Lucia (Lussekatter Saffron Bun Day)",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "start_date": "2027-12-12",
+  "end_date": "2027-12-12",
+  "month": "December",
+  "dates_confirmed": false,
+  "recurs": "yearly",
+  "kinds": "",
+  "focus": "Saffron buns (lussekatter) and glögg",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/sweden/stockholm/festivals/lucia-bread/"
+ },
+ {
+  "name": "Genoa Pesto World Championship",
+  "city": "Genoa",
+  "country": "Italy",
+  "start_date": "2028-03-18",
+  "end_date": "2028-03-18",
+  "month": "March",
+  "dates_confirmed": false,
+  "recurs": "every two years",
+  "kinds": "",
+  "focus": "Pesto genovese al mortaio",
+  "free_entry": true,
+  "page_url": "https://tablejourney.com/italy/genoa/festivals/genoa-pesto-world-championship/"
+ },
+ {
+  "name": "Bienal de Flamenco de Sevilla",
+  "city": "Seville",
+  "country": "Spain",
+  "start_date": "2028-09-09",
+  "end_date": "2028-10-03",
+  "month": "September",
+  "dates_confirmed": false,
+  "recurs": "every two years",
+  "kinds": "",
+  "focus": "Sherry, tapeo, flamenco-bar food crawls across the centro",
+  "free_entry": false,
+  "page_url": "https://tablejourney.com/spain/seville/festivals/bienal-de-flamenco/"
+ },
+ {
+  "name": "Terra Madre Salone del Gusto",
+  "city": "Turin",
+  "country": "Italy",
+  "start_date": "2028-09-28",
+  "end_date": "2028-10-01",
+  "month": "September",
+  "dates_confirmed": false,
+  "recurs": "every two years",
+  "kinds": "",
+  "focus": "Slow Food, global biodiversity",
+  "free_entry": "",
+  "page_url": "https://tablejourney.com/italy/turin/festivals/salone-del-gusto-terra-madre/"
  }
 ]
